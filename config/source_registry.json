@@ -183,12 +183,48 @@
   ],
   "candidates": [
     {
+      "id": "83aaa5294beb508c",
+      "domain": "game_systems",
+      "feed_id": "vcc_release_feed",
+      "title": "Creator Companion 2.3.0 Beta 3",
+      "url": "https://github.com/vrchat-community/creator-companion/releases/tag/2.3.0-beta.3",
+      "published": "2024-04-30T16:49:46Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "276fb7da491731aa",
+      "domain": "game_systems",
+      "feed_id": "vcc_release_feed",
+      "title": "Creator Companion 2.4.0 Beta 1",
+      "url": "https://github.com/vrchat-community/creator-companion/releases/tag/2.4.0-beta.1",
+      "published": "2024-10-11T19:21:21Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "c60c70f2728dcccc",
+      "domain": "game_systems",
+      "feed_id": "vcc_release_feed",
+      "title": "Creator Companion 2.5.0 Beta 1",
+      "url": "https://github.com/vrchat-community/creator-companion/releases/tag/2.5.0-beta.1",
+      "published": "2025-06-18T18:49:15Z",
+      "review": "unreviewed"
+    },
+    {
       "id": "30bf39f3815280e4",
       "domain": "game_systems",
       "feed_id": "vcc_release_feed",
       "title": "Creator Companion 2.5.0 Beta 2 (pre-release)",
       "url": "https://github.com/vrchat-community/creator-companion/releases/tag/2.5.0-beta.2",
       "published": "2026-06-25T19:55:44Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "03c5d72204a9f1aa",
+      "domain": "game_systems",
+      "feed_id": "vcc_release_feed",
+      "title": "Creator Companion 2.5.0 Beta 3",
+      "url": "https://github.com/vrchat-community/creator-companion/releases/tag/2.5.0-beta.3",
+      "published": "2026-11-19T20:12:20Z",
       "review": "unreviewed"
     },
     {
@@ -237,12 +273,138 @@
       "review": "unreviewed"
     },
     {
+      "id": "99dc2720781b0cc5",
+      "domain": "local_ai_agents",
+      "feed_id": "llamacpp_release_feed",
+      "title": "b13030",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+      "published": "2026-12-06T13:56:17Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "e84b778900c78023",
+      "domain": "local_ai_agents",
+      "feed_id": "llamacpp_release_feed",
+      "title": "b13032",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "published": "2026-12-06T15:29:25Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "98f24aada1df6f72",
+      "domain": "local_ai_agents",
+      "feed_id": "llamacpp_release_feed",
+      "title": "b13033",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+      "published": "2026-12-06T18:56:22Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "18f6b38642a2a9b7",
+      "domain": "local_ai_agents",
+      "feed_id": "llamacpp_release_feed",
+      "title": "b13034",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+      "published": "2026-12-06T19:16:19Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "d0a74edfa420a9ac",
+      "domain": "local_ai_agents",
+      "feed_id": "llamacpp_release_feed",
+      "title": "b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+      "published": "2026-12-06T17:30:23Z",
+      "review": "unreviewed"
+    },
+    {
       "id": "c525f99f59bd242f",
       "domain": "software_factory",
       "feed_id": "fastapi_release_feed",
       "title": "FastAPI 0.162.0",
       "url": "https://github.com/fastapi/fastapi/releases/tag/0.162.0",
       "published": "2026-10-23T18:47:17Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "ff30372ac34fcb06",
+      "domain": "software_factory",
+      "feed_id": "fastapi_release_feed",
+      "title": "0.163.2",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.163.2",
+      "published": "2026-11-17T18:28:44Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "749f854c75abdf7e",
+      "domain": "software_factory",
+      "feed_id": "fastapi_release_feed",
+      "title": "0.164.0",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.164.0",
+      "published": "2026-11-18T13:08:49Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "2be2f0fcbfff4274",
+      "domain": "software_factory",
+      "feed_id": "fastapi_release_feed",
+      "title": "0.165.0",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.0",
+      "published": "2026-11-18T19:14:20Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "d109fd246bea344c",
+      "domain": "software_factory",
+      "feed_id": "fastapi_release_feed",
+      "title": "0.165.1",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.1",
+      "published": "2026-12-03T13:10:50Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "d2533f8224d17c39",
+      "domain": "software_factory",
+      "feed_id": "fastapi_release_feed",
+      "title": "0.165.2",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+      "published": "2026-12-05T12:53:02Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "49d60b4928d1dc27",
+      "domain": "software_factory",
+      "feed_id": "uv_release_feed",
+      "title": "0.13.10",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.10",
+      "published": "2026-11-24T21:23:07Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "333aa91023979d34",
+      "domain": "software_factory",
+      "feed_id": "uv_release_feed",
+      "title": "0.13.11",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
+      "published": "2026-12-01T18:57:58Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "eb2248dbd5101605",
+      "domain": "software_factory",
+      "feed_id": "uv_release_feed",
+      "title": "0.13.12",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+      "published": "2026-12-01T22:25:48Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "e2b515278bed9f44",
+      "domain": "software_factory",
+      "feed_id": "uv_release_feed",
+      "title": "0.13.13",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+      "published": "2026-12-04T15:28:05Z",
       "review": "unreviewed"
     },
     {
@@ -261,6 +423,15 @@
       "title": "uv 0.13.6",
       "url": "https://github.com/astral-sh/uv/releases/tag/0.13.6",
       "published": "2026-10-27T00:47:49Z",
+      "review": "unreviewed"
+    },
+    {
+      "id": "dcf762b32bf000c8",
+      "domain": "software_factory",
+      "feed_id": "uv_release_feed",
+      "title": "0.13.9",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.9",
+      "published": "2026-11-17T09:57:55Z",
       "review": "unreviewed"
     }
   ]
